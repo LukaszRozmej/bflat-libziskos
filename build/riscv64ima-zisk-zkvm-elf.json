@@ -12,7 +12,7 @@
   "linker-flavor": "ld.lld",
   "linker": "rust-lld",
   "cpu": "generic-rv64",
-  "features": "+m,+a,+unaligned-scalar-mem",
+  "features": "+m,+a,+zba,+zbb,+zbs,+unaligned-scalar-mem",
   "max-atomic-width": 64,
   "atomic-cas": true,
   "singlethread": true,
